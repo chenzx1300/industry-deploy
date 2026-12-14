@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "results": [
     {
       "slug": "carbon-fiber-industry",
       "prompt": "碳纤维 · 先进复合材料",
-      "news_count": 66,
+      "news_count": 65,
       "fallback_count": 0,
       "total_companies": 8,
       "ok": true
@@ -28,7 +28,7 @@
     {
       "slug": "composite-insulator-industry",
       "prompt": "复合绝缘子",
-      "news_count": 76,
+      "news_count": 74,
       "fallback_count": 0,
       "total_companies": 8,
       "ok": true
@@ -44,7 +44,7 @@
     {
       "slug": "semiconductor-industry",
       "prompt": "半导体",
-      "news_count": 66,
+      "news_count": 65,
       "fallback_count": 0,
       "total_companies": 7,
       "ok": true
